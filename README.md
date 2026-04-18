@@ -18,11 +18,10 @@ MCC-based expense categorization
 Category-wise spending analysis
 Monthly trend analysis
 Interactive dashboard (Streamlit)
-KPI metrics:
+KPI Metrics:
 Total Spending
 Average Transaction
 Total Transactions
-Dynamic filtering by category
 🛠️ Tech Stack
 Python
 Pandas
@@ -37,7 +36,7 @@ Expense-Tracker-App/
 │   └── expenses.csv (sample dataset)
 │
 ├── images/
-│   ├── expense_dashboard.png
+│   ├── dashboard.png
 │   ├── category_chart.png
 │   ├── monthly_trend.png
 │   └── pie_chart.png
@@ -57,9 +56,9 @@ This project uses a sample dataset (expenses.csv) for demonstration.
 
 Due to GitHub file size limitations, large datasets are not included.
 
-📁 Included:
+Included:
 data/expenses.csv → Sample dataset
-📁 Not Included:
+Not Included:
 Raw transaction dataset
 Large cleaned dataset
 📸 Dashboard Screenshots
@@ -78,7 +77,7 @@ streamlit run src/dashboard.py
 📈 Insights
 Identified top spending categories
 Observed monthly spending trends
-Built interactive dashboard for financial analysis
+Built interactive dashboard
 💡 Key Learnings
 Data cleaning & preprocessing
 Feature engineering using MCC codes
