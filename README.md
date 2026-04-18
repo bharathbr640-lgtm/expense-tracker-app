@@ -184,9 +184,7 @@ This project can be enhanced by:
 
 ## 📊 Visualizations
 
-### Dashboard Overview
 
-![Dashboard Overview](images/dashboard.png)
 
 ### Category-wise Spending
 
