@@ -55,6 +55,29 @@ Expense-Tracker-App/
 ├── README.md
 └── venv/
 
+📦 Dataset Information
+
+This project uses a sample dataset (expenses.csv) for demonstration purposes.
+
+Due to GitHub file size limitations, the full dataset is not included in this repository.
+
+📁 Included:
+data/expenses.csv → Sample dataset for testing and demonstration
+📁 Not Included:
+Large raw dataset (credit card transactions)
+Full cleaned dataset
+🔄 How Data Was Generated
+
+The sample dataset was created from a larger transaction dataset by:
+
+Cleaning raw transaction data
+Mapping MCC codes to categories
+Sampling a subset of data for reproducibility
+⚠️ Note
+
+This dataset represents aggregated transaction data, not an individual user's spending.
+
+
 ⚙️ How to Run the Project
 1️⃣ Clone the Repository
 
