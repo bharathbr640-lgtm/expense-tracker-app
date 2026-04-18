@@ -61,4 +61,5 @@ outputs/
 *.tmp
 *.swp
 
+data/cleaned_expenses.csv
 data/credit_card_transactions-ibm_v2.csv
