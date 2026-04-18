@@ -1,0 +1,64 @@
+# ---------------------------
+# Python cache
+# ---------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ---------------------------
+# Virtual Environment
+# ---------------------------
+venv/
+env/
+ENV/
+
+# ---------------------------
+# Mac system files
+# ---------------------------
+.DS_Store
+
+# ---------------------------
+# Jupyter Notebook checkpoints
+# ---------------------------
+.ipynb_checkpoints/
+
+# ---------------------------
+# Streamlit cache
+# ---------------------------
+.streamlit/
+
+# ---------------------------
+# Logs
+# ---------------------------
+*.log
+
+# ---------------------------
+# Environment variables
+# ---------------------------
+.env
+
+# ---------------------------
+# IDE files (VS Code, PyCharm)
+# ---------------------------
+.vscode/
+.idea/
+
+# ---------------------------
+# Data files (OPTIONAL)
+# ---------------------------
+# Uncomment below if you don’t want to upload datasets
+# data/*.csv
+
+# ---------------------------
+# Outputs (generated files)
+# ---------------------------
+outputs/
+
+# ---------------------------
+# Temporary files
+# ---------------------------
+*.tmp
+*.swp
+
+data/credit_card_transactions-ibm_v2.csv
