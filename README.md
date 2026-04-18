@@ -2,7 +2,7 @@
 📌 Overview
 
 This project is a data-driven Expense Tracker Dashboard built using Python and Streamlit.
-It analyzes real-world credit card transaction data to help understand spending behavior, trends, and financial insights.
+It analyzes real-world credit card transaction data to understand spending behavior, trends, and financial insights.
 
 🎯 Objective
 
@@ -12,7 +12,7 @@ Cleans raw financial transaction data
 Categorizes expenses using MCC codes
 Analyzes spending patterns
 Visualizes insights through an interactive dashboard
-📊 Features
+🚀 Features
 Data cleaning and preprocessing
 MCC-based expense categorization
 Category-wise spending analysis
@@ -31,124 +31,64 @@ Plotly
 Streamlit
 Matplotlib
 📁 Project Structure
-
 Expense-Tracker-App/
 │
 ├── data/
-│ ├── cleaned_expenses.csv
-│ └── credit_card_transactions-ibm_v2.csv
+│   └── expenses.csv (sample dataset)
 │
 ├── images/
-│ ├── dashboard.png
-│ ├── category_chart.png
-│ ├── monthly_trend.png
-│ └── pie_chart.png
+│   ├── expense_dashboard.png
+│   ├── category_chart.png
+│   ├── monthly_trend.png
+│   └── pie_chart.png
 │
 ├── outputs/
 │
 ├── src/
-│ ├── analysis.py
-│ └── dashboard.py
+│   ├── analysis.py
+│   └── dashboard.py
 │
 ├── bank_to_expense_cleaner.py
 ├── requirements.txt
-├── README.md
-└── venv/
-
+└── README.md
 📦 Dataset Information
 
-This project uses a sample dataset (expenses.csv) for demonstration purposes.
+This project uses a sample dataset (expenses.csv) for demonstration.
 
-Due to GitHub file size limitations, the full dataset is not included in this repository.
+Due to GitHub file size limitations, large datasets are not included.
 
 📁 Included:
-data/expenses.csv → Sample dataset for testing and demonstration
+data/expenses.csv → Sample dataset
 📁 Not Included:
-Large raw dataset (credit card transactions)
-Full cleaned dataset
-🔄 How Data Was Generated
-
-The sample dataset was created from a larger transaction dataset by:
-
-Cleaning raw transaction data
-Mapping MCC codes to categories
-Sampling a subset of data for reproducibility
-⚠️ Note
-
-This dataset represents aggregated transaction data, not an individual user's spending.
-
-
-⚙️ How to Run the Project
-1️⃣ Clone the Repository
-
-git clone https://github.com/your-username/expense-tracker-app.git
-
-cd expense-tracker-app
-
-2️⃣ Create Virtual Environment (Optional)
-
-Mac/Linux:
-python3 -m venv venv
-source venv/bin/activate
-
-Windows:
-python -m venv venv
-venv\Scripts\activate
-
-3️⃣ Install Dependencies
-
-pip install -r requirements.txt
-
-4️⃣ Run Data Cleaning Script
-
-python bank_to_expense_cleaner.py
-
-5️⃣ Run Dashboard
-
-streamlit run src/dashboard.py
-
+Raw transaction dataset
+Large cleaned dataset
 📸 Dashboard Screenshots
+🏠 Full Dashboard
 
-Full Dashboard
+📊 Category-wise Spending
 
+📈 Monthly Trend
 
-Category-wise Spending
+🥧 Spending Distribution
 
-
-Monthly Trend
-
-
-Spending Distribution
-
-
-📈 Results & Insights
+⚙️ How to Run
+pip install -r requirements.txt
+python bank_to_expense_cleaner.py
+streamlit run src/dashboard.py
+📈 Insights
 Identified top spending categories
 Observed monthly spending trends
-Detected high concentration in certain expense categories
-Built an interactive dashboard for real-time analysis
+Built interactive dashboard for financial analysis
 💡 Key Learnings
-Real-world data cleaning
+Data cleaning & preprocessing
 Feature engineering using MCC codes
 Data visualization
-Dashboard building with Streamlit
-Business insights from data
+Dashboard development
 🚀 Future Improvements
 Budget alerts
-Expense prediction using ML
-User input tracking
-Deploy online (Streamlit Cloud)
-Mobile app integration
-🧠 Interview Explanation
-
-Problem:
-Users lack visibility into their spending patterns.
-
-Solution:
-Built a system that processes transaction data, categorizes it, and provides insights via dashboard.
-
-Impact:
-Helps in better financial decision-making.
-
+ML-based prediction
+Real-time tracking
+Deployment
 👨‍💻 Author
 
 Bharath B R
